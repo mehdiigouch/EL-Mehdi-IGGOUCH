@@ -19,7 +19,7 @@ My GitHub profile and data analytics portfolio
 <a href="https://github.com/mehdiigouch">
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="www.linkedin.com/in/elmehdi-i">
+<a href="https://www.linkedin.com/in/elmehdi-i/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -188,7 +188,7 @@ I'm always interested in learning, exchanging ideas, and collaborating on meanin
 <a href="https://github.com/mehdiigouch">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-<a href="www.linkedin.com/in/elmehdi-i">
+<a href="https://www.linkedin.com/in/elmehdi-i/">
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 
