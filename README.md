@@ -12,7 +12,7 @@ My GitHub profile and data analytics portfolio
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+DEXTER+%F0%9F%91%8B;Aspiring+Data+Analyst+%F0%9F%93%8A;SQL+%7C+Python+%7C+Power+BI;Turning+Data+Into+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+EL-Mehdi-IGGOUCH+%F0%9F%91%8B;Aspiring+Data+Analyst+%F0%9F%93%8A;SQL+%7C+Python+%7C+Power+BI;Turning+Data+Into+Insights" alt="Typing SVG" />
 
 <br/>
 
@@ -33,31 +33,23 @@ My GitHub profile and data analytics portfolio
 
 ---
 
-## `> whoami`
+## 👨‍💻 About Me
 
-```python
-class DataAnalyst:
-    def __init__(self):
-        self.name = "EL-Mehdi-IGGOUCH"
-        self.role = "Aspiring Data Analyst"
-        self.location = "Morocco 🇲🇦"
-        self.interests = [
-            "Data Analytics",
-            "Business Intelligence",
-            "Customer Behavior",
-            "Data Engineering",
-        ]
+Hey! I'm **El-Mehdi Iggouch**, an aspiring Data Analyst from 🇲🇦 Morocco.
 
-    def currently_building(self):
-        return [
-            "Sales analytics dashboards",
-            "SQL analysis projects",
-            "Python data pipelines",
-        ]
+I'm passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions.
 
-    def motto(self):
-        return "Explore. Analyze. Understand. Improve."
-```
+- 📊 **Interests:** Data Analytics, Business Intelligence, and Customer Behavior.
+- 🐍 **Python:** Data cleaning, pandas, and exploratory data analysis.
+- 🗄️ **SQL:** Querying databases and analyzing business data.
+- 📈 **Power BI & Excel:** Building dashboards and tracking KPIs.
+- 🚀 **Currently working on:** Sales analytics, SQL projects, and Python data pipelines.
+- 🎯 **Goal:** Build impactful analytics projects and grow as a Data Analyst.
+
+> 💡 Explore. Analyze. Understand. Improve.
+
+
+
 
 ## ⚡ What I'm Focused On
 
