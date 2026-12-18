@@ -194,8 +194,6 @@ I'm always interested in learning, exchanging ideas, and collaborating on meanin
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=58A6FF" alt="Profile views"/>
-
 **Thanks for stopping by! ⭐**
 
 *"Great insights start with great questions."*
